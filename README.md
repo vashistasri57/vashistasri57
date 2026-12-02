@@ -65,7 +65,7 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="YOUR_IMAGE_URL" width="100%" alt="Profile illustration"/>
+<img src="https://github.com/vashistasri57.png" width="100%" alt="Vashista Sri's GitHub profile picture"/>
 
 </td>
 </tr>
@@ -111,20 +111,20 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 
 ---
 
+
 <!-- ======================= GITHUB STATISTICS ======================= -->
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <i>GitHub statistics and top languages are automatically updated using GitHub Actions.</i>
+  <i>My GitHub activity and coding languages</i>
 </p>
 
 <div align="center">
-  
-<img src="https://github-stats-extended.vercel.app/api?username=vashistasri57&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15" width="49%" alt="GitHub statistics"/>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vashistasri57&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15" width="49%" alt="Most used programming languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=vashistasri57&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15&v=2" width="49%" alt="GitHub statistics"/>
 
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vashistasri57&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15&v=2" width="49%" alt="Most used programming languages"/>
 
 <br/><br/>
 
@@ -143,10 +143,11 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 <div align="center">
 
 <a href="https://github.com/vashistasri57/offerguard_ai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vashistasri57&repo=offerguard_ai&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27" width="49%" alt="OfferGuard AI"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=vashistasri57&repo=offerguard_ai&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27&v=2" width="49%" alt="OfferGuard AI"/>
 </a>
+
 <a href="https://github.com/vashistasri57/habit-tracker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=vashistasri57&repo=habit-tracker&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27" width="49%" alt="Habit Tracker"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=vashistasri57&repo=habit-tracker&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27&v=2" width="49%" alt="Habit Tracker"/>
 </a>
 
 <br/><br/>
