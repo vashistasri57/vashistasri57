@@ -131,8 +131,6 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vashistasri57&bg_color=1A1B27&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&radius=16" width="100%" alt="GitHub activity graph"/>
-
 </div>
 
 ---
