@@ -120,10 +120,11 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 </p>
 
 <div align="center">
+  
+<img src="https://github-stats-extended.vercel.app/api?username=vashistasri57&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15" width="49%" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=vashistasri57&show_icons=true&hide_border=true&include_all_commits=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15" width="49%" alt="GitHub statistics"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vashistasri57&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15" width="49%" alt="Most used programming languages"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vashistasri57&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=1A1B27&border_radius=15" width="49%" alt="Most used programming languages"/>
 
 <br/><br/>
 
