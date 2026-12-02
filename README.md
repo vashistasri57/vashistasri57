@@ -136,6 +136,7 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 
 ---
 
+
 <!-- ======================= FEATURED PROJECTS ======================= -->
 
 <h2 align="center">🚀 Featured Projects</h2>
@@ -143,11 +144,11 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 <div align="center">
 
 <a href="https://github.com/vashistasri57/offerguard_ai">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=vashistasri57&repo=offerguard_ai&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27&v=2" width="49%" alt="OfferGuard AI"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=vashistasri57&repo=offerguard_ai&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27&v=3" width="49%" alt="OfferGuard AI"/>
 </a>
 
 <a href="https://github.com/vashistasri57/habit-tracker">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=vashistasri57&repo=habit-tracker&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27&v=2" width="49%" alt="Habit Tracker"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=vashistasri57&repo=habit-tracker&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=1A1B27&v=3" width="49%" alt="Habit Tracker"/>
 </a>
 
 <br/><br/>
@@ -159,6 +160,7 @@ I'm a **B.Tech CSE – Data Science student** passionate about technology, artif
 </div>
 
 ---
+
 
 <!-- ======================= CONNECT ======================= -->
 
